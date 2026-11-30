@@ -7,6 +7,14 @@
       "kid": "dbRAeGqr8V_c2FwP4k4U5j8bCN4dA5Xx-2uDxsmxdpY",
       "use": "sig",
       "alg": "RS384"
+    },
+    {
+      "kty": "RSA",
+      "n": "zAzIEpDZwWarOtq3_ilD3x3IwDsFN3onoJtqpww7bSRbVogR8mGajxXHwyzpkQ4u40te5SGbDEo3gerpU5J0FAfa-ud1AQjNLbvLRRAx8puZf6cSq83Y1RcSeyzELBS1EPFw35-OUS7EM7rm4UdHyRT0znHkw3okwKJW_j1E8NpjvgwWX9obCzGBpq6No2S6xfLR5Y63cszU2izc57WYdfhefh87huoOpsbBRNmG5YaT0XF2bYiOKiuzOHRyEdw5wHHVidaK9l6t4Mow4Kh-cF6OvMHH_scAvokYcTIGzAFD_DBNiOYeIQsicDNgIEchiJEEgW7LwML8WrmLWtLsMw",
+      "e": "AQAB",
+      "kid": "9GwhVSPtn3QM_Gzp6kU3W4iK9BVhbrX4In9sO2HxOjY",
+      "use": "sig",
+      "alg": "RS384"
     }
   ]
 }
